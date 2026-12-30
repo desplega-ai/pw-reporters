@@ -182,7 +182,7 @@ export interface SerializedConfig {
   globalTimeout: number;
   maxFailures: number;
   preserveOutput: "always" | "never" | "failures-only";
-  updateSnapshots: "all" | "changed" | "missing" | "none";
+  updateSnapshots: "all" | "changed" | "missing" | "none" | "default";
   metadata: SerializedMetadata;
   grep: string[];
   grepInvert: string[] | null;
