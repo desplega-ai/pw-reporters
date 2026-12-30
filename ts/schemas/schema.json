@@ -646,7 +646,8 @@
             "all",
             "changed",
             "missing",
-            "none"
+            "none",
+            "default"
           ],
           "type": "string"
         },
